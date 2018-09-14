@@ -1,17 +1,16 @@
-Kubernetes
-Swarm
-Meos
-Marathon
-
-DockerUI
-Shipyard
-Portainer
-Daocloud
-Flocker
-RancherOS
-Panamax
-dockerweb
-DockerBoard
+1. Kubernetes
+1. Swarm
+1. Meos
+1. Marathon
+1. DockerUI
+1. Shipyard
+1. Portainer
+1. Daocloud
+1. Flocker
+1. RancherOS
+1. Panamax
+1. dockerweb
+1. DockerBoard
 
 【参考资料】
 1、Docker集中化web界面管理平台shipyard -https://segmentfault.com/a/1190000002464365
